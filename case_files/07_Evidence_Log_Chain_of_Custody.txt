@@ -1,0 +1,51 @@
+RAVENRIDGE POLICE DEPARTMENT
+EVIDENCE LOG / CHAIN OF CUSTODY  |  Case RPD-2026-11-0743
+========================================================================
+Evidence Log and Chain of Custody
+
+Case number:        RPD-2026-11-0743
+Evidence custodian: Evidence Tech Lena Park #530
+
+EVIDENCE ITEMS
+--------------
+ITEM  DESCRIPTION                          OWNER / SOURCE      DIGITAL IMAGE FILE
+E01   Google Pixel 8a                      Evan Brooks         Evan_Phone.dd
+E02   Brass table lamp (base + shade)      Scene, spare room   -- (crime lab)
+E03   Samsung Galaxy S24                   Amy Carter          Amy_Phone.dd
+E04   Google Pixel 9                       Tom Whitaker        Tom_Phone.dd
+E05   Motorola moto g 5G                   Hunter Reyes        Hunter_Phone.dd
+E06   Samsung Galaxy A55                   Denise Holloway     Denise_Phone.dd
+E07   White hand towel                     Scene, bathroom     -- (crime lab)
+
+CHAIN OF CUSTODY
+----------------
+DATE/TIME          ITEM(S)   FROM                  TO                    PURPOSE
+2026-11-07 23:40   E01       Scene                 Park #530             Collected, airplane mode,
+                                                                         Faraday bag
+2026-11-07 23:52   E02       Scene                 Park #530             Collected
+2026-11-08 00:05   E07       Scene                 Park #530             Collected
+2026-11-08 01:10   E01,E02,  Park #530             RPD Evidence Room     Storage
+                   E07
+2026-11-08 11:30   E03,E04   A. Carter, T. Whit.   Okafor #208           Consent surrender
+2026-11-08 11:45   E06       D. Holloway           Okafor #208           Consent surrender
+2026-11-08 11:50   E05       H. Reyes              Okafor #208           Consent surrender
+2026-11-08 12:10   E03-E06   Okafor #208           RPD Evidence Room     Storage
+2026-11-09 08:30   E02,E07   RPD Evidence Room     State Crime Lab       Prints / serology
+                                                                         (RESULTS PENDING)
+2026-11-09 09:00   E01,E03-  RPD Evidence Room     Digital Evidence Unit Logical + file system
+                   E06                                                   extraction
+2026-11-09 10:00   E01,E03-  Digital Evidence Unit Digital Evidence Unit Each extraction written
+                   E06                                                   to its own .dd image;
+                                                                         SHA-256 recorded
+
+DIGITAL EVIDENCE HANDLING NOTES
+-------------------------------
+Each phone extraction is a separate raw disk image with an MBR partition
+table and one ext2 partition. The published SHA-256 value for each image
+must be verified before analysis. Examiners work on a copy only. All
+timestamps inside the extractions are local time, America/Denver
+(UTC-07:00), unless a value carries its own offset.
+
+========================================================================
+FICTIONAL TRAINING MATERIAL. The Ravenridge Police Department and every
+person, place and phone number in this document are invented.

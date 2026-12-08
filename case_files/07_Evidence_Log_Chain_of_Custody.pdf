@@ -1,0 +1,90 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Title (Evidence Log and Chain of Custody) /Author (Ravenridge Police Department \(fictional\)) /Subject (Case RPD-2026-11-0743) /Producer (murder-mystery-lab generator) >>
+endobj
+7 0 obj
+<< /Length 4792 >>
+stream
+0.11 0.17 0.32 rg 0 714 612 78 re f
+0.75 0.62 0.25 rg 0 710 612 4 re f
+BT 1 g /F2 16 Tf 54 752 Td (RAVENRIDGE POLICE DEPARTMENT) Tj ET
+BT 1 g /F1 9.5 Tf 54 734 Td (EVIDENCE LOG / CHAIN OF CUSTODY   |   Case RPD-2026-11-0743   |   51 S University Ave, Ravenridge) Tj ET
+0.7 G 0.5 w 54 50 m 558 50 l S
+BT 0.35 g /F1 7.5 Tf 54 38 Td (FICTIONAL TRAINING MATERIAL -- Ravenridge PD and all persons, places and numbers are invented.) Tj ET
+BT 0.35 g /F1 7.5 Tf 506 38 Td (Page 1 of 1) Tj ET
+BT 0.0 g /F2 15 Tf 54.0 670.0 Td (Evidence Log and Chain of Custody) Tj ET
+0.6 G 0.8 w 54 655.0 m 558 655.0 l S
+BT 0.0 g /F2 9.5 Tf 54.0 639.0 Td (Case number) Tj ET
+BT 0.0 g /F1 9.5 Tf 177.6 639.0 Td (RPD-2026-11-0743) Tj ET
+BT 0.0 g /F2 9.5 Tf 54.0 626.5 Td (Evidence custodian) Tj ET
+BT 0.0 g /F1 9.5 Tf 177.6 626.5 Td (Evidence Tech Lena Park #530) Tj ET
+BT 0.0 g /F2 11.5 Tf 54.0 602.0 Td (Evidence items) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 586.0 Td (ITEM  DESCRIPTION                          OWNER / SOURCE      DIGITAL IMAGE FILE) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 575.5 Td (E01   Google Pixel 8a                      Evan Brooks         Evan_Phone.dd) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 565.0 Td (E02   Brass table lamp \(base + shade\)      Scene, spare room   -- \(crime lab\)) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 554.5 Td (E03   Samsung Galaxy S24                   Amy Carter          Amy_Phone.dd) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 544.0 Td (E04   Google Pixel 9                       Tom Whitaker        Tom_Phone.dd) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 533.5 Td (E05   Motorola moto g 5G                   Hunter Reyes        Hunter_Phone.dd) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 523.0 Td (E06   Samsung Galaxy A55                   Denise Holloway     Denise_Phone.dd) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 512.5 Td (E07   White hand towel                     Scene, bathroom     -- \(crime lab\)) Tj ET
+BT 0.0 g /F2 11.5 Tf 54.0 490.0 Td (Chain of custody) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 474.0 Td (DATE/TIME          ITEM\(S\)   FROM                  TO                    PURPOSE) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 463.5 Td (2026-11-07 23:40   E01       Scene                 Park #530             Collected, airplane mode,) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 453.0 Td (                                                                         Faraday bag) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 442.5 Td (2026-11-07 23:52   E02       Scene                 Park #530             Collected) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 432.0 Td (2026-11-08 00:05   E07       Scene                 Park #530             Collected) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 421.5 Td (2026-11-08 01:10   E01,E02,  Park #530             RPD Evidence Room     Storage) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 411.0 Td (                   E07) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 400.5 Td (2026-11-08 11:30   E03,E04   A. Carter, T. Whit.   Okafor #208           Consent surrender) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 390.0 Td (2026-11-08 11:45   E06       D. Holloway           Okafor #208           Consent surrender) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 379.5 Td (2026-11-08 11:50   E05       H. Reyes              Okafor #208           Consent surrender) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 369.0 Td (2026-11-08 12:10   E03-E06   Okafor #208           RPD Evidence Room     Storage) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 358.5 Td (2026-11-09 08:30   E02,E07   RPD Evidence Room     State Crime Lab       Prints / serology) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 348.0 Td (                                                                         \(RESULTS PENDING\)) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 337.5 Td (2026-11-09 09:00   E01,E03-  RPD Evidence Room     Digital Evidence Unit Logical + file system) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 327.0 Td (                   E06                                                   extraction) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 316.5 Td (2026-11-09 10:00   E01,E03-  Digital Evidence Unit Digital Evidence Unit Each extraction written) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 306.0 Td (                   E06                                                   to its own .dd image;) Tj ET
+BT 0.0 g /F3 8.2 Tf 54.0 295.5 Td (                                                                         SHA-256 recorded) Tj ET
+BT 0.0 g /F2 11.5 Tf 54.0 273.0 Td (Digital evidence handling notes) Tj ET
+BT 0.0 g /F1 10 Tf 54.0 257.0 Td (Each phone extraction is a separate raw disk image with an MBR partition table and one ext2) Tj ET
+BT 0.0 g /F1 10 Tf 54.0 244.0 Td (partition. The published SHA-256 value for each image must be verified before analysis. Examiners) Tj ET
+BT 0.0 g /F1 10 Tf 54.0 231.0 Td (work on a copy only. All timestamps inside the extractions are local time, America/Denver) Tj ET
+BT 0.0 g /F1 10 Tf 54.0 218.0 Td (\(UTC-07:00\), unless a value carries its own offset.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000415 00000 n 
+0000000606 00000 n 
+0000005450 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R /Info 6 0 R >>
+startxref
+5596
+%%EOF
